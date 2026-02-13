@@ -64,8 +64,8 @@ export class App {
     this.isSpinning = true;
     this.result = null;
 
-    // REGLA IMPORTANTE: Victor, Cristian y Jorge SIEMPRE obtienen 10, otros resultado aleatorio
-    const finalResult = this.selectedParticipant.isSpecial ? 10 : Math.floor(Math.random() * 11);
+    // REGLA IMPORTANTE: Victor, Cristian y Jorge SIEMPRE obtienen 10, otros obtienen del 0 al 4
+    const finalResult = this.selectedParticipant.isSpecial ? 10 : Math.floor(Math.random() * 5);
 
     // Calcular la rotación para que caiga exactamente en el resultado deseado
     const spins = 5 + Math.floor(Math.random() * 4); // Entre 5 y 8 vueltas completas
