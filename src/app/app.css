@@ -1,0 +1,402 @@
+/* ========================================
+   ESTILOS PREMIUM PARA LA RULETA
+   ======================================== */
+
+/* Glass Card Effect */
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5),
+              0 0 80px rgba(168, 85, 247, 0.15),
+              inset 0 0 20px rgba(255, 255, 255, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.6),
+              0 0 100px rgba(168, 85, 247, 0.3),
+              inset 0 0 30px rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Input Glass Style */
+.input-glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 1rem 1.5rem;
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.input-glass::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.input-glass:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(96, 165, 250, 0.8);
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.2),
+              0 0 30px rgba(96, 165, 250, 0.3);
+}
+
+/* Botones Premium */
+.btn-premium {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 800;
+  padding: 1rem 2rem;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4),
+              0 0 40px rgba(118, 75, 162, 0.3);
+}
+
+.btn-premium:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6),
+              0 0 60px rgba(118, 75, 162, 0.5);
+}
+
+.btn-premium:active {
+  transform: translateY(0);
+}
+
+/* Participant Cards */
+.participant-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 1.25rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.participant-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateX(4px);
+}
+
+.participant-card.selected-vip {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.3), rgba(5, 150, 105, 0.3));
+  border-color: rgba(16, 185, 129, 0.6);
+  box-shadow: 0 10px 40px rgba(16, 185, 129, 0.4),
+              inset 0 0 30px rgba(16, 185, 129, 0.2);
+  transform: translateX(6px);
+}
+
+.participant-card.selected-normal {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.3), rgba(185, 28, 28, 0.3));
+  border-color: rgba(239, 68, 68, 0.6);
+  box-shadow: 0 10px 40px rgba(239, 68, 68, 0.4),
+              inset 0 0 30px rgba(239, 68, 68, 0.2);
+  transform: translateX(6px);
+}
+
+.participant-card.unselected {
+  opacity: 0.85;
+}
+
+/* VIP Badge */
+.vip-badge {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #78350f;
+  font-weight: 900;
+  padding: 0.4rem 1rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(251, 191, 36, 0.5);
+  display: inline-block;
+}
+
+/* Botón Remove */
+.btn-remove {
+  background: rgba(239, 68, 68, 0.2);
+  border: 2px solid rgba(239, 68, 68, 0.4);
+  border-radius: 12px;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-remove:hover {
+  background: rgba(239, 68, 68, 0.4);
+  border-color: rgba(239, 68, 68, 0.8);
+  transform: scale(1.1);
+}
+
+/* Selected Banner */
+.selected-banner {
+  padding: 1.5rem;
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  border: 2px solid;
+  transition: all 0.3s ease;
+  animation: banner-appear 0.5s ease;
+}
+
+.selected-banner.vip-selected {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.3), rgba(5, 150, 105, 0.2));
+  border-color: rgba(16, 185, 129, 0.6);
+  box-shadow: 0 15px 50px rgba(16, 185, 129, 0.4),
+              inset 0 0 40px rgba(16, 185, 129, 0.1);
+}
+
+.selected-banner.normal-selected {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.3), rgba(185, 28, 28, 0.2));
+  border-color: rgba(239, 68, 68, 0.6);
+  box-shadow: 0 15px 50px rgba(239, 68, 68, 0.4),
+              inset 0 0 40px rgba(239, 68, 68, 0.1);
+}
+
+@keyframes banner-appear {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ruleta 3D Container */
+.wheel-container-3d {
+  transition: transform 4.5s cubic-bezier(0.17, 0.67, 0.12, 0.99);
+  transform-origin: center;
+  will-change: transform;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.5))
+          drop-shadow(0 0 80px rgba(168, 85, 247, 0.6));
+}
+
+/* Botones de la Ruleta */
+.btn-spin {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  font-weight: 900;
+  font-size: 1.25rem;
+  padding: 1.25rem 3rem;
+  border-radius: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  box-shadow: 0 15px 40px rgba(245, 87, 108, 0.5),
+              0 0 60px rgba(240, 147, 251, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-spin::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-spin:hover::before {
+  left: 100%;
+}
+
+.btn-spin:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 50px rgba(245, 87, 108, 0.7),
+              0 0 80px rgba(240, 147, 251, 0.6);
+}
+
+.btn-spin:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-reset {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 1.25rem 2.5rem;
+  border-radius: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+
+.btn-reset:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+}
+
+.btn-reset:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  display: inline-block;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Result Display */
+.result-display {
+  padding: 2rem;
+  border-radius: 24px;
+  backdrop-filter: blur(20px);
+  border: 3px solid;
+  animation: result-appear 0.5s ease-out;
+}
+
+@keyframes result-appear {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-display.result-perfect {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.4), rgba(5, 150, 105, 0.3));
+  border-color: rgba(16, 185, 129, 0.8);
+  box-shadow: 0 20px 60px rgba(16, 185, 129, 0.6),
+              inset 0 0 60px rgba(16, 185, 129, 0.2),
+              0 0 100px rgba(16, 185, 129, 0.4);
+}
+
+.result-display.result-fail {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.4), rgba(185, 28, 28, 0.3));
+  border-color: rgba(239, 68, 68, 0.8);
+  box-shadow: 0 20px 60px rgba(239, 68, 68, 0.6),
+              inset 0 0 60px rgba(239, 68, 68, 0.2);
+}
+
+.result-display.result-medium {
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.4), rgba(245, 158, 11, 0.3));
+  border-color: rgba(251, 191, 36, 0.8);
+  box-shadow: 0 20px 60px rgba(251, 191, 36, 0.6),
+              inset 0 0 60px rgba(251, 191, 36, 0.2);
+}
+
+.result-number {
+  font-size: 8rem;
+  font-weight: 900;
+  color: white;
+  text-shadow: 0 0 40px currentColor,
+               0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Custom Scrollbar */
+.custom-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(168, 85, 247, 0.5) rgba(255, 255, 255, 0.1);
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #764ba2 0%, #667eea 100%);
+}
+
+/* Drop Shadow Glow Effect */
+.drop-shadow-glow {
+  filter: drop-shadow(0 0 20px currentColor);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .glass-card {
+    padding: 1.5rem;
+    border-radius: 20px;
+  }
+  
+  .btn-spin {
+    font-size: 1rem;
+    padding: 1rem 2rem;
+  }
+  
+  .result-number {
+    font-size: 5rem;
+  }
+  
+  .wheel-container-3d {
+    max-width: 280px;
+  }
+}
+
+/* Divider custom */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.divider::before {
+  margin-right: 1rem;
+}
+
+.divider::after {
+  margin-left: 1rem;
+}
+
+/* Gradient fills for SVG */
+.fill-gradient-radial {
+  fill: url(#radialGradient);
+}
